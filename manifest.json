@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "O365 Login Killer",
+  "version": "1.0.0",
+  "description": "Nukes all Microsoft Office 365 login state (cookies, storage, MSAL tokens, service workers) and redirects to Outlook.",
+  "permissions": [
+    "cookies",
+    "browsingData",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://login.microsoftonline.com/*",
+    "https://login.live.com/*",
+    "https://account.microsoft.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://office.com/*",
+    "https://www.office.com/*",
+    "https://portal.office.com/*",
+    "https://teams.microsoft.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "O365 Login Killer"
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

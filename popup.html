@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>O365 Login Killer</title>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 320px;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    padding: 20px;
+  }
+  h1 {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 8px;
+    color: #ff4444;
+  }
+  p.desc {
+    font-size: 12px;
+    text-align: center;
+    color: #999;
+    margin-bottom: 16px;
+    line-height: 1.4;
+  }
+  button#nuke {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    background: #cc0000;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  button#nuke:hover { background: #ff2222; }
+  button#nuke:disabled {
+    background: #555;
+    cursor: wait;
+  }
+  #status {
+    margin-top: 12px;
+    font-size: 12px;
+    text-align: center;
+    min-height: 18px;
+    color: #8f8;
+  }
+  #status.error { color: #f88; }
+</style>
+</head>
+<body>
+  <h1>O365 Login Killer</h1>
+  <p class="desc">
+    Clears <strong>all</strong> Microsoft 365 login state&mdash;cookies,
+    localStorage, sessionStorage, Cache Storage, IndexedDB, and
+    Service Workers&mdash;then opens Outlook.
+  </p>
+  <button id="nuke">Nuke O365 Login &amp; Reload</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
